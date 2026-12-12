@@ -5,17 +5,17 @@
 
   outputs = { self, nixpkgs }:
     let
-      version = "26.1209.22210";
+      version = "26.1209.32027";
       systems = [ "x86_64-linux" "aarch64-linux" ];
       forAllSystems = nixpkgs.lib.genAttrs systems;
       debs = {
         x86_64-linux = {
           arch = "amd64";
-          hash = "sha256-gO0/HKTMTz58x9jEe8Ps+DS84uZqfa4VZxAVNjHCh7o=";
+          hash = "sha256-g11ucJ+moXHLZvdMSyBMCAUFOdydc5Y/MM2eHLT3U2E=";
         };
         aarch64-linux = {
           arch = "arm64";
-          hash = "sha256-51K7I5eHx3LG3IlqM95ndhjHRQCuCx2v5rYzw9Yo0lw=";
+          hash = "sha256-IwLN6BFPzPVkx0gH7i+57fP3I/6VQB8u6KcXjBeYmBs=";
         };
       };
     in {
